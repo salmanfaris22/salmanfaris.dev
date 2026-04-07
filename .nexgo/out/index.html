@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>salman-faris-portfolio | Salman Faris</title>
+<meta property="og:title" content="salman-faris-portfolio">
+<meta name="twitter:title" content="salman-faris-portfolio">
+<meta name="author" content="Salman Faris">
+<link rel="canonical" href="https://salmanfaris.dev/">
+<meta property="og:url" content="https://salmanfaris.dev/">
+<meta property="og:image" content="https://salmanfaris.dev/static/images/og-default.png">
+<meta name="twitter:image" content="https://salmanfaris.dev/static/images/og-default.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Salman Faris — Full Stack Developer">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@salmanfaris">
+<meta name="theme-color" content="#007acc">
+<link rel="icon" href="/static/images/favicon.ico">
+
+
+  
+  <link rel="preload" href="/static/css/global.css" as="style">
+  <link rel="preload" href="/static/js/portfolio.js" as="script">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/global.css">
+  <link rel="alternate" type="application/rss+xml" title="Salman Faris RSS Feed" href="/rss.xml">
+  <script src="/_nexgo/runtime.js" defer></script>
+  <script src="/_nexgo/island-runtime.js" defer></script>
+  <script src="/static/js/portfolio.js" defer></script>
+
+  
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://salmanfaris.dev/","name":"Home","position":1}]}</script>
+
+  
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Salman Faris — Full Stack Developer","url":"https://salmanfaris.dev"}</script>
+
+  
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","logo":"https://salmanfaris.dev/static/images/logo.png","name":"Salman Faris","url":"https://salmanfaris.dev"}</script>
+
+  
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Salman Faris is a Full Stack Developer specializing in Go (Golang), building high-performance scalable applications."},"name":"Who is Salman Faris?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Go, React, TypeScript, Docker, Kubernetes, AWS, PostgreSQL, Redis, gRPC, and more."},"name":"What technologies does Salman use?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Yes! Salman is open to new opportunities. Contact via email at salmanfariskalm@gmail.com."},"name":"Is Salman available for hire?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"NexGo is a Next.js-inspired web framework built with Go, featuring file-based routing, SSR, SSG, islands architecture, and 200k+ req/sec performance."},"name":"What is NexGo?"}]}</script>
+
+  
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","email":"salmanfariskalm@gmail.com","jobTitle":"Full Stack Developer","knowsAbout":["Go","Golang","React","TypeScript","Docker","Kubernetes","AWS","PostgreSQL"],"name":"Salman Faris","sameAs":["https://github.com/salmanfaris22","https://instagram.com/salmanfaris"],"url":"https://salmanfaris.dev"}</script>
+
+  
+  <script>
+(function(){
+  var cwv={lcp:0,cls:0,inp:0};
+  // LCP
+  if(window.PerformanceObserver){
+    try{
+      new PerformanceObserver(function(l){
+        var e=l.getEntries();cwv.lcp=e[e.length-1].startTime;
+      }).observe({type:'largest-contentful-paint',buffered:true});
+    }catch(e){}
+    // CLS
+    try{
+      var clsValue=0;
+      new PerformanceObserver(function(l){
+        l.getEntries().forEach(function(e){if(!e.hadRecentInput)clsValue+=e.value;});
+        cwv.cls=clsValue;
+      }).observe({type:'layout-shift',buffered:true});
+    }catch(e){}
+    // INP
+    try{
+      var inpEntries=[];
+      new PerformanceObserver(function(l){
+        l.getEntries().forEach(function(e){inpEntries.push(e.duration);});
+        inpEntries.sort(function(a,b){return b-a});
+        cwv.inp=inpEntries[0]||0;
+      }).observe({type:'event',buffered:true});
+    }catch(e){}
+  }
+  // Report on page hide
+  document.addEventListener('visibilitychange',function(){
+    if(document.visibilityState==='hidden'){
+      cwv.url=location.pathname;cwv.ts=Date.now();
+      if(navigator.sendBeacon){
+        navigator.sendBeacon('/api/vitals',JSON.stringify(cwv));
+      }
+    }
+  });
+})();
+</script>
+</head>
+<body>
+  
+  <div class="titlebar">
+    <div class="titlebar-left">
+      <div class="titlebar-icon">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M1.28 1.02L6.8 4.59V11.41L1.28 14.98L0 14.25V1.75L1.28 1.02ZM7.6 4.07L12.4 1.02L16 3.06V12.94L12.4 14.98L7.6 11.93V4.07ZM12.4 5.13L8.8 7.5V8.5L12.4 10.87V5.13Z" fill="#007acc"/></svg>
+      </div>
+      <div class="titlebar-menus">
+        
+        <div class="menu-item">
+          <span class="menu-trigger">File</span>
+          <div class="menu-dropdown">
+            <button class="menu-action" data-action="new-file"><span class="menu-label">New File</span><span class="menu-shortcut">Ctrl+N</span></button>
+            <button class="menu-action" data-action="open-file"><span class="menu-label">Open File...</span><span class="menu-shortcut">Ctrl+O</span></button>
+            <button class="menu-action" data-action="open-folder"><span class="menu-label">Open Folder...</span><span class="menu-shortcut">Ctrl+K</span></button>
+            <div class="menu-separator"></div>
+            <button class="menu-action" data-action="save"><span class="menu-label">Save</span><span class="menu-shortcut">Ctrl+S</span></button>
+            <button class="menu-action" data-action="save-as"><span class="menu-label">Save As...</span><span class="menu-shortcut">Ctrl+Shift+S</span></button>
+            <div class="menu-separator"></div>
+            <button class="menu-action" data-action="download-cv"><span class="menu-label">Download Resume</span><span class="menu-shortcut"></span></button>
+            <div class="menu-separator"></div>
+            <button class="menu-action" data-action="close-tab"><span class="menu-label">Close Editor</span><span class="menu-shortcut">Ctrl+W</span></button>
+          </div>
+        </div>
+        
+        <div class="menu-item">
+          <span class="menu-trigger">Edit</span>
+          <div class="menu-dropdown">
+            <button class="menu-action disabled"><span class="menu-label">Undo</span><span class="menu-shortcut">Ctrl+Z</span></button>
+            <button class="menu-action disabled"><span class="menu-label">Redo</span><span class="menu-shortcut">Ctrl+Shift+Z</span></button>
+            <div class="menu-separator"></div>
+            <button class="menu-action" data-action="copy-email"><span class="menu-label">Copy Email</span><span class="menu-shortcut"></span></button>
+            <button class="menu-action" data-action="copy-phone"><span class="menu-label">Copy Phone</span><span class="menu-shortcut"></span></button>
+            <div class="menu-separator"></div>
+            <button class="menu-action" data-action="find"><span class="menu-label">Find</span><span class="menu-shortcut">Ctrl+F</span></button>
+            <button class="menu-action" data-action="find-replace"><span class="menu-label">Find and Replace</span><span class="menu-shortcut">Ctrl+H</span></button>
+          </div>
+        </div>
+        
+        <div class="menu-item">
+          <span class="menu-trigger">View</span>
+          <div class="menu-dropdown">
+            <button class="menu-action" data-action="toggle-sidebar"><span class="menu-label">Toggle Sidebar</span><span class="menu-shortcut">Ctrl+B</span></button>
+            <button class="menu-action" data-action="toggle-terminal"><span class="menu-label">Toggle Terminal</span><span class="menu-shortcut">Ctrl+`</span></button>
+            <div class="menu-separator"></div>
+            <button class="menu-action" data-tab="about"><span class="menu-label">About.go</span><span class="menu-shortcut">1</span></button>
+            <button class="menu-action" data-tab="skills"><span class="menu-label">Skills.json</span><span class="menu-shortcut">2</span></button>
+            <button class="menu-action" data-tab="projects"><span class="menu-label">Projects.tsx</span><span class="menu-shortcut">3</span></button>
+            <button class="menu-action" data-tab="experience"><span class="menu-label">Experience.md</span><span class="menu-shortcut">4</span></button>
+            <button class="menu-action" data-tab="contact"><span class="menu-label">Contact.html</span><span class="menu-shortcut">5</span></button>
+            <div class="menu-separator"></div>
+            <button class="menu-action" data-action="toggle-fullscreen"><span class="menu-label">Toggle Fullscreen</span><span class="menu-shortcut">F11</span></button>
+          </div>
+        </div>
+        
+        <div class="menu-item">
+          <span class="menu-trigger">Go</span>
+          <div class="menu-dropdown">
+            <button class="menu-action" data-tab="about"><span class="menu-label">Go to About</span><span class="menu-shortcut"></span></button>
+            <button class="menu-action" data-tab="skills"><span class="menu-label">Go to Skills</span><span class="menu-shortcut"></span></button>
+            <button class="menu-action" data-tab="projects"><span class="menu-label">Go to Projects</span><span class="menu-shortcut"></span></button>
+            <button class="menu-action" data-tab="experience"><span class="menu-label">Go to Experience</span><span class="menu-shortcut"></span></button>
+            <button class="menu-action" data-tab="contact"><span class="menu-label">Go to Contact</span><span class="menu-shortcut"></span></button>
+            <div class="menu-separator"></div>
+            <a class="menu-action" href="https://github.com/salmanfaris22" target="_blank" rel="noopener"><span class="menu-label">Go to GitHub</span><span class="menu-shortcut"></span></a>
+            <a class="menu-action" href="https://salmanfaris.dev" target="_blank" rel="noopener"><span class="menu-label">Go to Website</span><span class="menu-shortcut"></span></a>
+          </div>
+        </div>
+        
+        <div class="menu-item">
+          <span class="menu-trigger">Terminal</span>
+          <div class="menu-dropdown">
+            <button class="menu-action" data-action="toggle-terminal"><span class="menu-label">New Terminal</span><span class="menu-shortcut">Ctrl+`</span></button>
+            <button class="menu-action" data-action="toggle-terminal"><span class="menu-label">Toggle Terminal</span><span class="menu-shortcut">Ctrl+`</span></button>
+            <div class="menu-separator"></div>
+            <button class="menu-action" data-action="run-build"><span class="menu-label">Run Build Task</span><span class="menu-shortcut">Ctrl+Shift+B</span></button>
+            <button class="menu-action" data-action="run-task"><span class="menu-label">Run Task...</span><span class="menu-shortcut"></span></button>
+          </div>
+        </div>
+        
+        <div class="menu-item">
+          <span class="menu-trigger">Help</span>
+          <div class="menu-dropdown">
+            <a class="menu-action" href="https://github.com/salmanfaris22" target="_blank" rel="noopener"><span class="menu-label">GitHub Profile</span><span class="menu-shortcut"></span></a>
+            <a class="menu-action" href="https://salmanfaris.dev" target="_blank" rel="noopener"><span class="menu-label">Portfolio Website</span><span class="menu-shortcut"></span></a>
+            <a class="menu-action" href="mailto:salmanfariskalm@gmail.com"><span class="menu-label">Send Email</span><span class="menu-shortcut"></span></a>
+            <div class="menu-separator"></div>
+            <button class="menu-action" data-action="show-about"><span class="menu-label">About Salman Faris</span><span class="menu-shortcut"></span></button>
+            <div class="menu-separator"></div>
+            <a class="menu-action" href="https://github.com/salmanfaris22/nexgo" target="_blank" rel="noopener"><span class="menu-label">Built with NexGo</span><span class="menu-shortcut">v2.2.1</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="titlebar-center">
+      <span class="titlebar-title">Salman Faris — Portfolio</span>
+    </div>
+    <div class="titlebar-right">
+      <div class="titlebar-btn minimize"></div>
+      <div class="titlebar-btn maximize"></div>
+      <div class="titlebar-btn close"></div>
+    </div>
+  </div>
+
+  
+  <div class="search-panel" id="search-panel">
+    <div class="search-input-wrap">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M15.25 0C11.53 0 8.5 3.03 8.5 6.75C8.5 8.35 9.06 9.82 9.98 10.99L0 20.97L1.03 22L11.01 12.02C12.18 12.94 13.65 13.5 15.25 13.5C18.97 13.5 22 10.47 22 6.75C22 3.03 18.97 0 15.25 0Z" fill="currentColor"/></svg>
+      <input type="text" class="search-input" id="search-input" placeholder="Search portfolio..." autocomplete="off">
+      <button class="search-close" id="search-close">&times;</button>
+    </div>
+    <div class="search-results" id="search-results"></div>
+  </div>
+
+  <div class="vscode-container">
+    
+    <aside class="activity-bar" role="navigation" aria-label="Activity Bar">
+      <div class="activity-icons-top">
+        <button class="activity-icon active" data-section="explorer" title="Explorer (Ctrl+Shift+E)" aria-label="Explorer">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M17.5 0H8.5L7 1.5V6H2.5L1 7.5V22.5699L2.5 24H14.5699L16 22.5699V18H20.7L22 16.5699V4.5L17.5 0ZM17.5 2.12L19.88 4.5H17.5V2.12ZM14.5 22.5H2.5V7.5H7V16.5699L8.5 18H14.5V22.5ZM20.5 16.5H8.5V1.5H16V6H20.5V16.5Z" fill="currentColor"/></svg>
+        </button>
+        <button class="activity-icon" data-action="find" title="Search (Ctrl+Shift+F)" aria-label="Search">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M15.25 0C11.53 0 8.5 3.03 8.5 6.75C8.5 8.35 9.06 9.82 9.98 10.99L0 20.97L1.03 22L11.01 12.02C12.18 12.94 13.65 13.5 15.25 13.5C18.97 13.5 22 10.47 22 6.75C22 3.03 18.97 0 15.25 0ZM15.25 12C12.35 12 10 9.65 10 6.75C10 3.85 12.35 1.5 15.25 1.5C18.15 1.5 20.5 3.85 20.5 6.75C20.5 9.65 18.15 12 15.25 12Z" fill="currentColor"/></svg>
+        </button>
+        <button class="activity-icon" data-section="git" title="Source Control (Ctrl+Shift+G)" aria-label="Source Control">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M21.007 8.22C21.007 6.81 20.177 5.56 18.957 4.94C18.328 3.72 17.088 2.89 15.672 2.89C13.538 2.89 11.811 4.61 11.811 6.75C11.811 7.59 12.087 8.36 12.557 9L11.187 10.37C10.554 9.9 9.777 9.62 8.937 9.62C8.426 9.62 7.939 9.72 7.491 9.9V8.22C9.087 7.59 10.222 6.05 10.222 4.24C10.222 1.9 8.32 0 5.979 0C3.639 0 1.737 1.9 1.737 4.24C1.737 6.05 2.871 7.59 4.467 8.22V15.78C2.871 16.41 1.737 17.95 1.737 19.76C1.737 22.1 3.639 24 5.979 24C8.32 24 10.222 22.1 10.222 19.76C10.222 17.95 9.087 16.41 7.491 15.78V13.42C7.939 13.6 8.426 13.7 8.937 13.7C11.071 13.7 12.798 11.98 12.798 9.84C12.798 9.69 12.789 9.53 12.774 9.38L14.337 7.82C14.739 8.1 15.187 8.31 15.672 8.42V15.78C14.076 16.41 12.942 17.95 12.942 19.76C12.942 22.1 14.843 24 17.184 24C19.524 24 21.426 22.1 21.426 19.76C21.426 17.95 20.292 16.41 18.696 15.78V8.22H21.007Z" fill="currentColor"/></svg>
+        </button>
+        <button class="activity-icon" data-section="extensions" title="Extensions (Ctrl+Shift+X)" aria-label="Extensions">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M13.5 1.5L15 0H21L22.5 1.5V7.5L21 9H15L13.5 7.5V1.5ZM15 1.5V7.5H21V1.5H15ZM1.5 10.5L3 9H9L10.5 10.5V16.5L9 18H3L1.5 16.5V10.5ZM3 10.5V16.5H9V10.5H3ZM13.5 10.5L15 9H21L22.5 10.5V16.5L21 18H15L13.5 16.5V10.5ZM15 10.5V16.5H21V10.5H15ZM1.5 1.5L3 0H9L10.5 1.5V7.5L9 9H3L1.5 7.5V1.5ZM3 1.5V7.5H9V1.5H3Z" fill="currentColor"/></svg>
+        </button>
+      </div>
+      <div class="activity-icons-bottom">
+        <button class="activity-icon" data-tab="contact" title="Profile" aria-label="Profile">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 12C14.21 12 16 10.21 16 8C16 5.79 14.21 4 12 4C9.79 4 8 5.79 8 8C8 10.21 9.79 12 12 12ZM12 5.5C13.38 5.5 14.5 6.62 14.5 8C14.5 9.38 13.38 10.5 12 10.5C10.62 10.5 9.5 9.38 9.5 8C9.5 6.62 10.62 5.5 12 5.5ZM12 13.5C9.33 13.5 4 14.84 4 17.5V20H20V17.5C20 14.84 14.67 13.5 12 13.5Z" fill="currentColor"/></svg>
+        </button>
+        <button class="activity-icon" title="Settings" aria-label="Settings">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M19.14 12.94C19.18 12.64 19.2 12.33 19.2 12C19.2 11.68 19.18 11.36 19.13 11.06L21.16 9.48C21.34 9.34 21.39 9.07 21.28 8.87L19.36 5.55C19.24 5.33 18.99 5.26 18.77 5.33L16.38 6.29C15.88 5.91 15.35 5.59 14.76 5.35L14.4 2.81C14.36 2.57 14.16 2.4 13.92 2.4H10.08C9.84 2.4 9.65 2.57 9.61 2.81L9.25 5.35C8.66 5.59 8.12 5.92 7.63 6.29L5.24 5.33C5.02 5.25 4.77 5.33 4.65 5.55L2.74 8.87C2.62 9.08 2.66 9.34 2.86 9.48L4.89 11.06C4.84 11.36 4.8 11.69 4.8 12C4.8 12.31 4.82 12.64 4.87 12.94L2.84 14.52C2.66 14.66 2.61 14.93 2.72 15.13L4.64 18.45C4.76 18.67 5.01 18.74 5.23 18.67L7.62 17.71C8.12 18.09 8.65 18.41 9.24 18.65L9.6 21.19C9.65 21.43 9.84 21.6 10.08 21.6H13.92C14.16 21.6 14.36 21.43 14.39 21.19L14.75 18.65C15.34 18.41 15.88 18.09 16.37 17.71L18.76 18.67C18.98 18.75 19.23 18.67 19.35 18.45L21.27 15.13C21.39 14.91 21.34 14.66 21.15 14.52L19.14 12.94ZM12 15.6C10.02 15.6 8.4 13.98 8.4 12C8.4 10.02 10.02 8.4 12 8.4C13.98 8.4 15.6 10.02 15.6 12C15.6 13.98 13.98 15.6 12 15.6Z" fill="currentColor"/></svg>
+        </button>
+      </div>
+    </aside>
+
+    
+    <aside class="sidebar" id="sidebar" role="complementary" aria-label="Explorer">
+      <div class="sidebar-header">
+        <span>EXPLORER</span>
+        <button class="sidebar-toggle-btn" aria-label="Toggle sidebar">...</button>
+      </div>
+      <div class="sidebar-section">
+        <div class="sidebar-section-title" data-collapse="portfolio">
+          <span class="chevron open">&#9656;</span> PORTFOLIO
+        </div>
+        <div class="sidebar-files" id="portfolio-files">
+          <button class="sidebar-file active" data-tab="landing">
+            <span class="file-icon html"></span> index.html
+          </button>
+          <button class="sidebar-file" data-tab="about">
+            <span class="file-icon go"></span> About.go
+          </button>
+          <button class="sidebar-file" data-tab="skills">
+            <span class="file-icon json"></span> Skills.json
+          </button>
+          <button class="sidebar-file" data-tab="projects">
+            <span class="file-icon ts"></span> Projects.tsx
+          </button>
+          <button class="sidebar-file" data-tab="experience">
+            <span class="file-icon md"></span> Experience.md
+          </button>
+          <button class="sidebar-file" data-tab="contact">
+            <span class="file-icon html"></span> Contact.html
+          </button>
+          
+        </div>
+      </div>
+      <div class="sidebar-section">
+        <div class="sidebar-section-title" data-collapse="links">
+          <span class="chevron open">&#9656;</span> QUICK LINKS
+        </div>
+        <div class="sidebar-files" id="links-files">
+          <a class="sidebar-file" href="https://salmanfaris.dev" target="_blank" rel="noopener">
+            <span class="file-icon link"></span> salmanfaris.dev
+          </a>
+          <a class="sidebar-file" href="https://github.com/salmanfaris22" target="_blank" rel="noopener">
+            <span class="file-icon link"></span> GitHub
+          </a>
+          <a class="sidebar-file" href="mailto:salmanfariskalm@gmail.com">
+            <span class="file-icon link"></span> Email
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    
+    <div class="editor-wrapper">
+      
+      <main class="editor-area" id="nexgo-root">
+        
+<div class="editor-tabs" role="tablist">
+  <button class="editor-tab active" data-tab="landing" role="tab" aria-selected="true">
+    <span class="file-icon html"></span> index.html
+    <span class="tab-close">&times;</span>
+  </button>
+  <button class="editor-tab" data-tab="about" role="tab" aria-selected="false">
+    <span class="file-icon go"></span> About.go
+    <span class="tab-close">&times;</span>
+  </button>
+  <button class="editor-tab" data-tab="skills" role="tab" aria-selected="false">
+    <span class="file-icon json"></span> Skills.json
+    <span class="tab-close">&times;</span>
+  </button>
+  <button class="editor-tab" data-tab="projects" role="tab" aria-selected="false">
+    <span class="file-icon ts"></span> Projects.tsx
+    <span class="tab-close">&times;</span>
+  </button>
+  <button class="editor-tab" data-tab="experience" role="tab" aria-selected="false">
+    <span class="file-icon md"></span> Experience.md
+    <span class="tab-close">&times;</span>
+  </button>
+  <button class="editor-tab" data-tab="contact" role="tab" aria-selected="false">
+    <span class="file-icon html"></span> Contact.html
+    <span class="tab-close">&times;</span>
+  </button>
+</div>
+
+
+<div class="breadcrumb-bar">
+  <span class="breadcrumb-item">portfolio</span>
+  <span class="breadcrumb-sep">&rsaquo;</span>
+  <span class="breadcrumb-item">src</span>
+  <span class="breadcrumb-sep">&rsaquo;</span>
+  <span class="breadcrumb-item active" id="breadcrumb-file">index.html</span>
+</div>
+
+
+<div class="editor-content">
+
+  
+  <section class="tab-panel active" id="panel-landing" role="tabpanel" data-file="index.html">
+    <div class="landing-page">
+      
+      <div class="landing-avatar-section animate-fade-up">
+        <div class="avatar-ring">
+          <div class="avatar-glow"></div>
+          <div class="avatar-placeholder">
+            <span class="avatar-initials">SF</span>
+          </div>
+          <div class="avatar-status"></div>
+        </div>
+      </div>
+
+      
+      <div class="landing-hero animate-fade-up delay-1">
+        <div class="landing-badge">
+          <span class="badge-dot"></span> Available for hire
+        </div>
+        <h1 class="landing-name">
+          <span class="landing-hello">Hello, I'm</span>
+          <span class="name-glow">Salman Faris</span>
+        </h1>
+        <div class="landing-title">
+          <span class="title-prefix">&gt; </span>
+          <span class="typing-wrapper">
+            <span class="typing-text" id="hero-typing"></span>
+            <span class="typing-cursor">|</span>
+          </span>
+        </div>
+      </div>
+
+      
+      <p class="landing-desc animate-fade-up delay-2">
+        I build high-performance, scalable applications with <strong>Go</strong> and modern web technologies.
+        Passionate about clean architecture, developer experience, and shipping products that matter.
+      </p>
+
+      
+      <div class="landing-cta animate-fade-up delay-3">
+        <button class="btn-primary glow-btn" data-tab="contact">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM20 8L12 13L4 8V6L12 11L20 6V8Z"/></svg>
+          Contact Me
+        </button>
+        <button class="btn-secondary" data-tab="projects">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20 6H12L10 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V8C22 6.9 21.1 6 20 6Z"/></svg>
+          View Projects
+        </button>
+        <button class="btn-secondary" data-tab="about">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/></svg>
+          View Code
+        </button>
+      </div>
+
+      
+      <div class="landing-stats animate-fade-up delay-4">
+        <div class="stat">
+          <span class="stat-number" data-count="5">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-count="30">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Projects Built</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-count="10">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Open Source</span>
+        </div>
+      </div>
+
+      
+      <div class="landing-stack animate-fade-up delay-5">
+        <span class="stack-label">Tech Stack:</span>
+        <div class="stack-chips">
+          <span class="stack-chip"><span class="skill-dot go-dot"></span>Go</span>
+          <span class="stack-chip"><span class="skill-dot react-dot"></span>React</span>
+          <span class="stack-chip"><span class="skill-dot ts-dot"></span>TypeScript</span>
+          <span class="stack-chip"><span class="skill-dot docker-dot"></span>Docker</span>
+          <span class="stack-chip"><span class="skill-dot k8s-dot"></span>Kubernetes</span>
+          <span class="stack-chip"><span class="skill-dot aws-dot"></span>AWS</span>
+          <span class="stack-chip"><span class="skill-dot pg-dot"></span>PostgreSQL</span>
+          <span class="stack-chip"><span class="skill-dot redis-dot"></span>Redis</span>
+        </div>
+      </div>
+
+      
+      <div class="landing-social animate-fade-up delay-5">
+        <a href="https://github.com/salmanfaris22" target="_blank" rel="noopener" class="social-btn" title="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12C2 16.418 4.865 20.166 8.839 21.489C9.339 21.581 9.521 21.278 9.521 21.017C9.521 20.782 9.513 20.139 9.508 19.296C6.726 19.896 6.139 17.782 6.139 17.782C5.685 16.619 5.029 16.316 5.029 16.316C4.121 15.692 5.098 15.705 5.098 15.705C6.101 15.774 6.629 16.735 6.629 16.735C7.521 18.266 8.97 17.832 9.539 17.579C9.631 16.929 9.889 16.495 10.175 16.249C7.955 16 5.62 15.132 5.62 11.288C5.62 10.188 6.01 9.289 6.649 8.584C6.546 8.335 6.203 7.314 6.747 5.924C6.747 5.924 7.587 5.659 9.497 6.966C10.31 6.749 11.16 6.64 12 6.636C12.845 6.64 13.697 6.749 14.513 6.966C16.42 5.659 17.258 5.924 17.258 5.924C17.804 7.314 17.461 8.335 17.358 8.584C17.999 9.289 18.385 10.188 18.385 11.288C18.385 15.143 16.047 15.997 13.82 16.24C14.171 16.539 14.492 17.131 14.492 18.042C14.492 19.352 14.48 20.406 14.48 21.017C14.48 21.281 14.659 21.587 15.167 21.487C19.138 20.162 22 16.416 22 12C22 6.477 17.523 2 12 2Z"/></svg>
+        </a>
+        <a href="mailto:salmanfariskalm@gmail.com" class="social-btn" title="Email">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM20 8L12 13L4 8V6L12 11L20 6V8Z"/></svg>
+        </a>
+        <a href="https://instagram.com/salmanfaris" target="_blank" rel="noopener" class="social-btn" title="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M7.8 2H16.2C19.4 2 22 4.6 22 7.8V16.2C22 19.4 19.4 22 16.2 22H7.8C4.6 22 2 19.4 2 16.2V7.8C2 4.6 4.6 2 7.8 2ZM12 7C9.24 7 7 9.24 7 12C7 14.76 9.24 17 12 17C14.76 17 17 14.76 17 12C17 9.24 14.76 7 12 7ZM12 15C10.34 15 9 13.66 9 12C9 10.34 10.34 9 12 9C13.66 9 15 10.34 15 12C15 13.66 13.66 15 12 15ZM17.25 5.5C16.56 5.5 16 6.06 16 6.75C16 7.44 16.56 8 17.25 8C17.94 8 18.5 7.44 18.5 6.75C18.5 6.06 17.94 5.5 17.25 5.5Z"/></svg>
+        </a>
+        <a href="https://salmanfaris.dev" target="_blank" rel="noopener" class="social-btn" title="Website">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM11 19.93C7.05 19.44 4 16.08 4 12C4 11.38 4.08 10.79 4.21 10.21L9 15V16C9 17.1 9.9 18 11 18V19.93ZM17.9 17.39C17.64 16.58 16.9 16 16 16H15V13C15 12.45 14.55 12 14 12H8V10H10C10.55 10 11 9.55 11 9V7H13C14.1 7 15 6.1 15 5V4.59C17.93 5.78 20 8.65 20 12C20 14.08 19.2 15.97 17.9 17.39Z"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="tab-panel" id="panel-about" role="tabpanel" data-file="About.go">
+    
+    <div class="code-editor code-animated">
+      <div class="line-numbers" aria-hidden="true">
+        <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span>
+        <span>6</span><span>7</span><span>8</span><span>9</span><span>10</span>
+        <span>11</span><span>12</span><span>13</span><span>14</span><span>15</span>
+        <span>16</span><span>17</span><span>18</span><span>19</span><span>20</span>
+        <span>21</span><span>22</span><span>23</span><span>24</span><span>25</span>
+        <span>26</span><span>27</span><span>28</span><span>29</span><span>30</span>
+        <span>31</span><span>32</span><span>33</span><span>34</span><span>35</span>
+        <span>36</span><span>37</span><span>38</span><span>39</span><span>40</span>
+        <span>41</span><span>42</span><span>43</span><span>44</span><span>45</span>
+        <span>46</span><span>47</span><span>48</span><span>49</span><span>50</span>
+        <span>51</span><span>52</span><span>53</span><span>54</span><span>55</span>
+        <span>56</span><span>57</span><span>58</span><span>59</span><span>60</span>
+        <span>61</span><span>62</span><span>63</span><span>64</span><span>65</span>
+        <span>66</span><span>67</span>
+      </div>
+      <div class="code-content">
+        <pre><code><div class="code-line"><span class="kw">package</span> <span class="pkg">main</span></div>
+<div class="code-line"></div>
+<div class="code-line glow-line"><span class="comment">// ================================================</span></div>
+<div class="code-line glow-line"><span class="comment">//   Salman Faris | Full Stack Developer</span></div>
+<div class="code-line glow-line"><span class="comment">//   Specializing in Go (Golang)</span></div>
+<div class="code-line glow-line"><span class="comment">//   Website: salmanfaris.dev</span></div>
+<div class="code-line glow-line"><span class="comment">// ================================================</span></div>
+<div class="code-line"></div>
+<div class="code-line"><span class="kw">import</span> (</div>
+<div class="code-line">    <span class="str">"fmt"</span></div>
+<div class="code-line">    <span class="str">"passion"</span></div>
+<div class="code-line">    <span class="str">"creativity"</span></div>
+<div class="code-line">    <span class="str">"golang/mastery"</span></div>
+<div class="code-line">    <span class="str">"fullstack/engineering"</span></div>
+<div class="code-line">)</div>
+<div class="code-line"></div>
+<div class="code-line highlight-line"><span class="kw">type</span> <span class="type">Developer</span> <span class="kw">struct</span> {</div>
+<div class="code-line">    Name        <span class="type">string</span>   <span class="comment">`json:"name"`</span></div>
+<div class="code-line">    Title       <span class="type">string</span>   <span class="comment">`json:"title"`</span></div>
+<div class="code-line">    Location    <span class="type">string</span>   <span class="comment">`json:"location"`</span></div>
+<div class="code-line">    Website     <span class="type">string</span>   <span class="comment">`json:"website"`</span></div>
+<div class="code-line">    Email       <span class="type">string</span>   <span class="comment">`json:"email"`</span></div>
+<div class="code-line">    Phone       <span class="type">string</span>   <span class="comment">`json:"phone"`</span></div>
+<div class="code-line">    Stack       <span class="type">[]string</span> <span class="comment">`json:"stack"`</span></div>
+<div class="code-line">    Passion     <span class="type">[]string</span> <span class="comment">`json:"passion"`</span></div>
+<div class="code-line">    Available   <span class="type">bool</span>     <span class="comment">`json:"available"`</span></div>
+<div class="code-line highlight-line">}</div>
+<div class="code-line"></div>
+<div class="code-line"><span class="kw">func</span> <span class="fn">main</span>() {</div>
+<div class="code-line active-line">    me := &amp;<span class="type">Developer</span>{</div>
+<div class="code-line">        Name:      <span class="str">"Salman Faris"</span>,</div>
+<div class="code-line">        Title:     <span class="str">"Full Stack Developer"</span>,</div>
+<div class="code-line">        Location:  <span class="str">"India"</span>,</div>
+<div class="code-line">        Website:   <span class="str">"salmanfaris.dev"</span>,</div>
+<div class="code-line">        Email:     <span class="str">"salmanfariskalm@gmail.com"</span>,</div>
+<div class="code-line">        Phone:     <span class="str">"+996 182 19977"</span>,</div>
+<div class="code-line">        Stack:     []<span class="type">string</span>{</div>
+<div class="code-line">            <span class="str">"Go"</span>, <span class="str">"React"</span>, <span class="str">"TypeScript"</span>,</div>
+<div class="code-line">            <span class="str">"Docker"</span>, <span class="str">"Kubernetes"</span>, <span class="str">"AWS"</span>,</div>
+<div class="code-line">            <span class="str">"PostgreSQL"</span>, <span class="str">"Redis"</span>, <span class="str">"gRPC"</span>,</div>
+<div class="code-line">        },</div>
+<div class="code-line">        Passion:   []<span class="type">string</span>{</div>
+<div class="code-line">            <span class="str">"Building scalable backends in Go"</span>,</div>
+<div class="code-line">            <span class="str">"Crafting beautiful web experiences"</span>,</div>
+<div class="code-line">            <span class="str">"Open source contributions"</span>,</div>
+<div class="code-line">            <span class="str">"System architecture &amp; design"</span>,</div>
+<div class="code-line">            <span class="str">"Performance optimization"</span>,</div>
+<div class="code-line">        },</div>
+<div class="code-line">        Available: <span class="kw">true</span>,</div>
+<div class="code-line">    }</div>
+<div class="code-line"></div>
+<div class="code-line glow-line">    <span class="comment">// Building the future, one goroutine at a time.</span></div>
+<div class="code-line">    <span class="fn">fmt</span>.<span class="fn">Printf</span>(<span class="str">"Hello World! I'm %s\n"</span>, me.Name)</div>
+<div class="code-line">    <span class="fn">fmt</span>.<span class="fn">Printf</span>(<span class="str">"Check out my work at %s\n"</span>, me.Website)</div>
+<div class="code-line"></div>
+<div class="code-line">    <span class="kw">if</span> me.Available {</div>
+<div class="code-line">        <span class="fn">fmt</span>.<span class="fn">Println</span>(<span class="str">"I'm open for new opportunities!"</span>)</div>
+<div class="code-line">    }</div>
+<div class="code-line"></div>
+<div class="code-line glow-line">    <span class="comment">// Let's build something amazing together.</span></div>
+<div class="code-line">    engineering.<span class="fn">Start</span>(me)</div>
+<div class="code-line">    mastery.<span class="fn">Never</span>(<span class="str">"stop learning"</span>)</div>
+<div class="code-line">}</div>
+<div class="code-line"></div>
+<div class="code-line"><span class="comment">// Output:</span></div>
+<div class="code-line"><span class="comment">// Hello World! I'm Salman Faris</span></div>
+<div class="code-line"><span class="comment">// Check out my work at salmanfaris.dev</span></div>
+<div class="code-line"><span class="comment">// I'm open for new opportunities!</span></div></code></pre>
+        
+        <div class="editor-cursor"></div>
+      </div>
+      
+      <div class="minimap" aria-hidden="true">
+        <div class="minimap-code"></div>
+        <div class="minimap-slider"></div>
+      </div>
+    </div>
+
+    
+    <div class="about-hero">
+      <div class="hero-greeting animate-fade-up">
+        <span class="comment">// Hello, World!</span>
+      </div>
+      <h1 class="hero-name animate-fade-up delay-1">
+        <span class="name-glow">Salman Faris</span>
+      </h1>
+      <div class="hero-title animate-fade-up delay-2">
+        <span class="title-prefix">&gt; </span>
+        <span class="typing-wrapper">
+          <span class="typing-text" id="hero-typing"></span>
+          <span class="typing-cursor">|</span>
+        </span>
+      </div>
+      <p class="hero-desc animate-fade-up delay-3">
+        I build high-performance, scalable applications with <strong>Go</strong> and modern web technologies.
+        Passionate about clean architecture, developer experience, and shipping products that matter.
+      </p>
+      <div class="hero-cta animate-fade-up delay-4">
+        <button class="btn-primary glow-btn" data-tab="contact">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM20 8L12 13L4 8V6L12 11L20 6V8Z"/></svg>
+          Contact Me
+        </button>
+        <button class="btn-secondary" data-tab="projects">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20 6H12L10 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V8C22 6.9 21.1 6 20 6Z"/></svg>
+          View Projects
+        </button>
+      </div>
+      <div class="hero-stats animate-fade-up delay-5">
+        <div class="stat">
+          <span class="stat-number" data-count="5">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-count="30">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Projects Built</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-count="10">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Open Source</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="tab-panel" id="panel-skills" role="tabpanel" data-file="Skills.json">
+    <div class="code-editor">
+      <div class="line-numbers" aria-hidden="true">
+        <span>1</span><span>2</span><span>3</span>
+      </div>
+      <div class="code-content">
+        <pre><code><div class="code-line glow-line"><span class="comment">// My technical toolkit — hover to explore</span></div>
+<div class="code-line"><span class="kw">const</span> <span class="fn">skills</span>: <span class="type">Record</span>&lt;<span class="type">string</span>, <span class="type">Skill[]</span>&gt; = {</div></code></pre>
+      </div>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-category animate-on-scroll">
+        <h3 class="skill-category-title">
+          <span class="bracket">{</span> Backend <span class="bracket">}</span>
+        </h3>
+        <div class="skill-items">
+          <div class="skill-chip" data-level="95"><span class="skill-dot go-dot"></span>Go (Golang)</div>
+          <div class="skill-chip" data-level="80"><span class="skill-dot node-dot"></span>Node.js</div>
+          <div class="skill-chip" data-level="75"><span class="skill-dot python-dot"></span>Python</div>
+          <div class="skill-chip" data-level="85"><span class="skill-dot rest-dot"></span>REST APIs</div>
+          <div class="skill-chip" data-level="80"><span class="skill-dot graphql-dot"></span>GraphQL</div>
+          <div class="skill-chip" data-level="85"><span class="skill-dot grpc-dot"></span>gRPC</div>
+        </div>
+      </div>
+      <div class="skill-category animate-on-scroll">
+        <h3 class="skill-category-title">
+          <span class="bracket">{</span> Frontend <span class="bracket">}</span>
+        </h3>
+        <div class="skill-items">
+          <div class="skill-chip" data-level="90"><span class="skill-dot react-dot"></span>React</div>
+          <div class="skill-chip" data-level="85"><span class="skill-dot ts-dot"></span>TypeScript</div>
+          <div class="skill-chip" data-level="80"><span class="skill-dot next-dot"></span>Next.js</div>
+          <div class="skill-chip" data-level="90"><span class="skill-dot css-dot"></span>CSS / Tailwind</div>
+          <div class="skill-chip" data-level="85"><span class="skill-dot html-dot"></span>HTML5</div>
+          <div class="skill-chip" data-level="75"><span class="skill-dot vue-dot"></span>Vue.js</div>
+        </div>
+      </div>
+      <div class="skill-category animate-on-scroll">
+        <h3 class="skill-category-title">
+          <span class="bracket">{</span> DevOps & Tools <span class="bracket">}</span>
+        </h3>
+        <div class="skill-items">
+          <div class="skill-chip" data-level="90"><span class="skill-dot docker-dot"></span>Docker</div>
+          <div class="skill-chip" data-level="80"><span class="skill-dot k8s-dot"></span>Kubernetes</div>
+          <div class="skill-chip" data-level="85"><span class="skill-dot aws-dot"></span>AWS</div>
+          <div class="skill-chip" data-level="90"><span class="skill-dot git-dot"></span>Git</div>
+          <div class="skill-chip" data-level="80"><span class="skill-dot ci-dot"></span>CI/CD</div>
+          <div class="skill-chip" data-level="75"><span class="skill-dot terraform-dot"></span>Terraform</div>
+        </div>
+      </div>
+      <div class="skill-category animate-on-scroll">
+        <h3 class="skill-category-title">
+          <span class="bracket">{</span> Databases <span class="bracket">}</span>
+        </h3>
+        <div class="skill-items">
+          <div class="skill-chip" data-level="90"><span class="skill-dot pg-dot"></span>PostgreSQL</div>
+          <div class="skill-chip" data-level="85"><span class="skill-dot mongo-dot"></span>MongoDB</div>
+          <div class="skill-chip" data-level="85"><span class="skill-dot redis-dot"></span>Redis</div>
+          <div class="skill-chip" data-level="75"><span class="skill-dot mysql-dot"></span>MySQL</div>
+          <div class="skill-chip" data-level="70"><span class="skill-dot elastic-dot"></span>Elasticsearch</div>
+          <div class="skill-chip" data-level="70"><span class="skill-dot sqlite-dot"></span>SQLite</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="tab-panel" id="panel-projects" role="tabpanel" data-file="Projects.tsx">
+    <div class="code-editor">
+      <div class="line-numbers" aria-hidden="true">
+        <span>1</span><span>2</span><span>3</span>
+      </div>
+      <div class="code-content">
+        <pre><code><div class="code-line glow-line"><span class="comment">// Featured projects — click to explore</span></div>
+<div class="code-line"><span class="kw">export default function</span> <span class="fn">Projects</span>(): <span class="type">JSX.Element</span> {</div></code></pre>
+      </div>
+    </div>
+    <div class="projects-grid">
+      <article class="project-card animate-on-scroll">
+        <div class="project-header">
+          <div class="project-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2"/><path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2"/><path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2"/></svg></div>
+          <div class="project-links"><a href="#" aria-label="Source"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12C2 16.418 4.865 20.166 8.839 21.489C9.339 21.581 9.521 21.278 9.521 21.017C9.521 20.782 9.513 20.139 9.508 19.296C6.726 19.896 6.139 17.782 6.139 17.782C5.685 16.619 5.029 16.316 5.029 16.316C4.121 15.692 5.098 15.705 5.098 15.705C6.101 15.774 6.629 16.735 6.629 16.735C7.521 18.266 8.97 17.832 9.539 17.579C9.631 16.929 9.889 16.495 10.175 16.249C7.955 16 5.62 15.132 5.62 11.288C5.62 10.188 6.01 9.289 6.649 8.584C6.546 8.335 6.203 7.314 6.747 5.924C6.747 5.924 7.587 5.659 9.497 6.966C10.31 6.749 11.16 6.64 12 6.636C12.845 6.64 13.697 6.749 14.513 6.966C16.42 5.659 17.258 5.924 17.258 5.924C17.804 7.314 17.461 8.335 17.358 8.584C17.999 9.289 18.385 10.188 18.385 11.288C18.385 15.143 16.047 15.997 13.82 16.24C14.171 16.539 14.492 17.131 14.492 18.042C14.492 19.352 14.48 20.406 14.48 21.017C14.48 21.281 14.659 21.587 15.167 21.487C19.138 20.162 22 16.416 22 12C22 6.477 17.523 2 12 2Z"/></svg></a></div>
+        </div>
+        <h3 class="project-title">NexGo Framework</h3>
+        <p class="project-desc">A Next.js-inspired Go web framework with file-based routing, SSR, SSG, islands architecture, and 200k+ req/sec performance.</p>
+        <div class="project-tech"><span class="tech-tag">Go</span><span class="tech-tag">HTTP</span><span class="tech-tag">SSR</span><span class="tech-tag">Islands</span></div>
+      </article>
+      <article class="project-card animate-on-scroll">
+        <div class="project-header">
+          <div class="project-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M13 2L3 14H12L11 22L21 10H12L13 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></div>
+          <div class="project-links"><a href="#" aria-label="Source"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12C2 16.418 4.865 20.166 8.839 21.489C9.339 21.581 9.521 21.278 9.521 21.017V19.296C6.726 19.896 6.139 17.782 6.139 17.782C5.685 16.619 5.029 16.316 5.029 16.316C4.121 15.692 5.098 15.705 5.098 15.705C6.101 15.774 6.629 16.735 6.629 16.735C7.521 18.266 8.97 17.832 9.539 17.579V16.249C7.955 16 5.62 15.132 5.62 11.288C5.62 10.188 6.01 9.289 6.649 8.584L6.747 5.924C6.747 5.924 7.587 5.659 9.497 6.966C10.31 6.749 11.16 6.64 12 6.636C12.845 6.64 13.697 6.749 14.513 6.966C16.42 5.659 17.258 5.924 17.258 5.924L17.358 8.584C17.999 9.289 18.385 10.188 18.385 11.288C18.385 15.143 16.047 15.997 13.82 16.24V18.042C14.492 19.352 14.48 20.406 14.48 21.017C14.48 21.281 14.659 21.587 15.167 21.487C19.138 20.162 22 16.416 22 12C22 6.477 17.523 2 12 2Z"/></svg></a></div>
+        </div>
+        <h3 class="project-title">GoAPI Gateway</h3>
+        <p class="project-desc">High-performance API gateway built in Go with rate limiting, JWT auth, request routing, and real-time monitoring dashboard.</p>
+        <div class="project-tech"><span class="tech-tag">Go</span><span class="tech-tag">gRPC</span><span class="tech-tag">Redis</span><span class="tech-tag">Docker</span></div>
+      </article>
+      <article class="project-card animate-on-scroll">
+        <div class="project-header">
+          <div class="project-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M21 16V8C21 6.9 20.1 6 19 6H5C3.9 6 3 6.9 3 8V16C3 17.1 3.9 18 5 18H19C20.1 18 21 17.1 21 16Z" fill="currentColor"/><path d="M1 20H23V22H1V20Z" fill="currentColor"/></svg></div>
+          <div class="project-links"><a href="#" aria-label="Source"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12C2 16.418 4.865 20.166 8.839 21.489C9.339 21.581 9.521 21.278 9.521 21.017V19.296C6.726 19.896 6.139 17.782 6.139 17.782L5.098 15.705C6.101 15.774 6.629 16.735 6.629 16.735C7.521 18.266 8.97 17.832 9.539 17.579V16.249C7.955 16 5.62 15.132 5.62 11.288C5.62 10.188 6.01 9.289 6.649 8.584C13.697 6.749 14.513 6.966C16.42 5.659 17.258 5.924 17.258 5.924L17.358 8.584C17.999 9.289 18.385 10.188 18.385 11.288V21.017C14.48 21.281 14.659 21.587 15.167 21.487C19.138 20.162 22 16.416 22 12C22 6.477 17.523 2 12 2Z"/></svg></a></div>
+        </div>
+        <h3 class="project-title">DevDash</h3>
+        <p class="project-desc">Real-time developer dashboard with system monitoring, deployment tracking, and incident management built with Go + React.</p>
+        <div class="project-tech"><span class="tech-tag">Go</span><span class="tech-tag">React</span><span class="tech-tag">WebSocket</span><span class="tech-tag">PostgreSQL</span></div>
+      </article>
+      <article class="project-card animate-on-scroll">
+        <div class="project-header">
+          <div class="project-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 1L3 5V11C3 16.55 6.84 21.74 12 23C17.16 21.74 21 16.55 21 11V5L12 1ZM12 11.99H19C18.47 16.11 15.72 19.78 12 20.93V12H5V6.3L12 3.19V11.99Z" fill="currentColor"/></svg></div>
+          <div class="project-links"><a href="#" aria-label="Source"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12C2 16.418 4.865 20.166 8.839 21.489V21.017V19.296C6.726 19.896 6.139 17.782 6.139 17.782L5.098 15.705C6.101 15.774 6.629 16.735 6.629 16.735V16.249C7.955 16 5.62 15.132 5.62 11.288V8.584C13.697 6.749 14.513 6.966 16.42 5.659C17.258 5.924 17.258 5.924 17.358 8.584C17.999 9.289 18.385 10.188 18.385 11.288V21.017C14.48 21.281 15.167 21.487 19.138 20.162C22 16.416 22 12 22 12C22 6.477 17.523 2 12 2Z"/></svg></a></div>
+        </div>
+        <h3 class="project-title">AuthForge</h3>
+        <p class="project-desc">Zero-dependency authentication library for Go with JWT, OAuth2, session management, and RBAC built from scratch.</p>
+        <div class="project-tech"><span class="tech-tag">Go</span><span class="tech-tag">JWT</span><span class="tech-tag">OAuth2</span><span class="tech-tag">Security</span></div>
+      </article>
+      <article class="project-card animate-on-scroll">
+        <div class="project-header">
+          <div class="project-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M20 6H12L10 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V8C22 6.9 21.1 6 20 6ZM20 18H4V6H9.17L11.17 8H20V18Z" fill="currentColor"/></svg></div>
+          <div class="project-links"><a href="#" aria-label="Source"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12S6.477 22 12 22 22 17.523 22 12 17.523 2 12 2z"/></svg></a></div>
+        </div>
+        <h3 class="project-title">CloudFS</h3>
+        <p class="project-desc">Distributed file storage system with S3-compatible API, chunked uploads, deduplication, and multi-region replication.</p>
+        <div class="project-tech"><span class="tech-tag">Go</span><span class="tech-tag">AWS S3</span><span class="tech-tag">Distributed</span><span class="tech-tag">gRPC</span></div>
+      </article>
+      <article class="project-card animate-on-scroll">
+        <div class="project-header">
+          <div class="project-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M20 2H4C2.9 2 2 2.9 2 4V22L6 18H20C21.1 18 22 17.1 22 16V4C22 2.9 21.1 2 20 2ZM20 16H5.17L4 17.17V4H20V16Z" fill="currentColor"/></svg></div>
+          <div class="project-links"><a href="#" aria-label="Source"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12S6.477 22 12 22 22 17.523 22 12 17.523 2 12 2z"/></svg></a></div>
+        </div>
+        <h3 class="project-title">GoChat</h3>
+        <p class="project-desc">Real-time chat platform with WebSocket, message persistence, file sharing, typing indicators, and end-to-end encryption.</p>
+        <div class="project-tech"><span class="tech-tag">Go</span><span class="tech-tag">WebSocket</span><span class="tech-tag">React</span><span class="tech-tag">MongoDB</span></div>
+      </article>
+    </div>
+  </section>
+
+  
+  <section class="tab-panel" id="panel-experience" role="tabpanel" data-file="Experience.md">
+    <div class="code-editor">
+      <div class="line-numbers" aria-hidden="true"><span>1</span><span>2</span><span>3</span></div>
+      <div class="code-content">
+        <pre><code><div class="code-line glow-line"><span class="comment"># Experience & Journey</span></div>
+<div class="code-line"><span class="comment">## A timeline of professional growth</span></div></code></pre>
+      </div>
+    </div>
+    <div class="experience-timeline">
+      <div class="timeline-line"></div>
+      <div class="timeline-item animate-on-scroll">
+        <div class="timeline-dot pulse-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">2023 - Present</div>
+          <h3 class="timeline-title">Senior Full Stack Developer</h3>
+          <p class="timeline-company">// Building scalable systems</p>
+          <ul class="timeline-details">
+            <li>Architected microservices handling 100k+ RPM in Go</li>
+            <li>Led migration from monolith to event-driven architecture</li>
+            <li>Reduced API latency by 60% through Go optimization</li>
+            <li>Mentored team of 5 junior developers</li>
+          </ul>
+          <div class="timeline-tech"><span class="tech-tag">Go</span><span class="tech-tag">Kubernetes</span><span class="tech-tag">PostgreSQL</span><span class="tech-tag">gRPC</span></div>
+        </div>
+      </div>
+      <div class="timeline-item animate-on-scroll">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">2021 - 2023</div>
+          <h3 class="timeline-title">Full Stack Developer</h3>
+          <p class="timeline-company">// Shipping features end-to-end</p>
+          <ul class="timeline-details">
+            <li>Built real-time data pipeline processing 1M+ events/day</li>
+            <li>Developed RESTful APIs serving 50+ frontend clients</li>
+            <li>Implemented CI/CD pipelines reducing deploy time by 70%</li>
+            <li>Created internal tools used by 200+ employees</li>
+          </ul>
+          <div class="timeline-tech"><span class="tech-tag">Go</span><span class="tech-tag">React</span><span class="tech-tag">AWS</span><span class="tech-tag">Docker</span></div>
+        </div>
+      </div>
+      <div class="timeline-item animate-on-scroll">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">2019 - 2021</div>
+          <h3 class="timeline-title">Backend Developer</h3>
+          <p class="timeline-company">// Where the Go journey began</p>
+          <ul class="timeline-details">
+            <li>Transitioned from Node.js to Go for performance-critical services</li>
+            <li>Built authentication system handling 10k+ concurrent sessions</li>
+            <li>Designed database schemas for multi-tenant SaaS platform</li>
+            <li>Open-sourced 5+ Go libraries adopted by community</li>
+          </ul>
+          <div class="timeline-tech"><span class="tech-tag">Go</span><span class="tech-tag">Node.js</span><span class="tech-tag">MongoDB</span><span class="tech-tag">Redis</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="tab-panel" id="panel-contact" role="tabpanel" data-file="Contact.html">
+    <div class="code-editor">
+      <div class="line-numbers" aria-hidden="true"><span>1</span><span>2</span><span>3</span></div>
+      <div class="code-content">
+        <pre><code><div class="code-line glow-line"><span class="comment">&lt;!-- Let's connect and build something together --&gt;</span></div>
+<div class="code-line"><span class="kw">&lt;section</span> <span class="attr">class</span>=<span class="str">"contact"</span><span class="kw">&gt;</span></div></code></pre>
+      </div>
+    </div>
+    <div class="contact-section">
+      <div class="contact-left animate-on-scroll">
+        <h2 class="contact-heading">
+          <span class="comment-line">// Get in touch</span>
+          Let's Work Together
+        </h2>
+        <p class="contact-desc">
+          I'm always open to discussing new projects, creative ideas, or opportunities to be part of something amazing. Feel free to reach out!
+        </p>
+        <div class="contact-links">
+          <a href="mailto:salmanfariskalm@gmail.com" class="contact-link">
+            <div class="contact-link-icon email-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM20 8L12 13L4 8V6L12 11L20 6V8Z" fill="currentColor"/></svg></div>
+            <div class="contact-link-info"><span class="contact-link-label">Email</span><span class="contact-link-value">salmanfariskalm@gmail.com</span></div>
+          </a>
+          <a href="tel:+99618219977" class="contact-link">
+            <div class="contact-link-icon phone-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M6.62 10.79C8.06 13.62 10.38 15.93 13.21 17.38L15.41 15.18C15.69 14.9 16.08 14.82 16.43 14.94C17.55 15.31 18.75 15.51 20 15.51C20.55 15.51 21 15.96 21 16.51V20C21 20.55 20.55 21 20 21C10.61 21 3 13.39 3 4C3 3.45 3.45 3 4 3H7.5C8.05 3 8.5 3.45 8.5 4C8.5 5.25 8.7 6.45 9.07 7.57C9.18 7.92 9.1 8.31 8.82 8.59L6.62 10.79Z" fill="currentColor"/></svg></div>
+            <div class="contact-link-info"><span class="contact-link-label">Phone</span><span class="contact-link-value">+996 182 19977</span></div>
+          </a>
+          <a href="https://instagram.com/salmanfaris" target="_blank" rel="noopener" class="contact-link">
+            <div class="contact-link-icon insta-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M7.8 2H16.2C19.4 2 22 4.6 22 7.8V16.2C22 19.4 19.4 22 16.2 22H7.8C4.6 22 2 19.4 2 16.2V7.8C2 4.6 4.6 2 7.8 2ZM7.6 4C5.61 4 4 5.61 4 7.6V16.4C4 18.39 5.61 20 7.6 20H16.4C18.39 20 20 18.39 20 16.4V7.6C20 5.61 18.39 4 16.4 4H7.6ZM17.25 5.5C17.94 5.5 18.5 6.06 18.5 6.75C18.5 7.44 17.94 8 17.25 8C16.56 8 16 7.44 16 6.75C16 6.06 16.56 5.5 17.25 5.5ZM12 7C14.76 7 17 9.24 17 12C17 14.76 14.76 17 12 17C9.24 17 7 14.76 7 12C7 9.24 9.24 7 12 7ZM12 9C10.34 9 9 10.34 9 12C9 13.66 10.34 15 12 15C13.66 15 15 13.66 15 12C15 10.34 13.66 9 12 9Z" fill="currentColor"/></svg></div>
+            <div class="contact-link-info"><span class="contact-link-label">Instagram</span><span class="contact-link-value">@salmanfaris</span></div>
+          </a>
+          <a href="https://salmanfaris.dev" target="_blank" rel="noopener" class="contact-link">
+            <div class="contact-link-icon web-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM11 19.93C7.05 19.44 4 16.08 4 12C4 11.38 4.08 10.79 4.21 10.21L9 15V16C9 17.1 9.9 18 11 18V19.93ZM17.9 17.39C17.64 16.58 16.9 16 16 16H15V13C15 12.45 14.55 12 14 12H8V10H10C10.55 10 11 9.55 11 9V7H13C14.1 7 15 6.1 15 5V4.59C17.93 5.78 20 8.65 20 12C20 14.08 19.2 15.97 17.9 17.39Z" fill="currentColor"/></svg></div>
+            <div class="contact-link-info"><span class="contact-link-label">Website</span><span class="contact-link-value">salmanfaris.dev</span></div>
+          </a>
+          <a href="https://github.com/salmanfaris22" target="_blank" rel="noopener" class="contact-link">
+            <div class="contact-link-icon github-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.477 2 2 6.477 2 12C2 16.418 4.865 20.166 8.839 21.489C9.339 21.581 9.521 21.278 9.521 21.017C9.521 20.782 9.513 20.139 9.508 19.296C6.726 19.896 6.139 17.782 6.139 17.782C5.685 16.619 5.029 16.316 5.029 16.316C4.121 15.692 5.098 15.705 5.098 15.705C6.101 15.774 6.629 16.735 6.629 16.735C7.521 18.266 8.97 17.832 9.539 17.579C9.631 16.929 9.889 16.495 10.175 16.249C7.955 16 5.62 15.132 5.62 11.288C5.62 10.188 6.01 9.289 6.649 8.584C6.546 8.335 6.203 7.314 6.747 5.924C6.747 5.924 7.587 5.659 9.497 6.966C10.31 6.749 11.16 6.64 12 6.636C12.845 6.64 13.697 6.749 14.513 6.966C16.42 5.659 17.258 5.924 17.258 5.924C17.804 7.314 17.461 8.335 17.358 8.584C17.999 9.289 18.385 10.188 18.385 11.288C18.385 15.143 16.047 15.997 13.82 16.24C14.171 16.539 14.492 17.131 14.492 18.042C14.492 19.352 14.48 20.406 14.48 21.017C14.48 21.281 14.659 21.587 15.167 21.487C19.138 20.162 22 16.416 22 12C22 6.477 17.523 2 12 2Z" fill="currentColor"/></svg></div>
+            <div class="contact-link-info"><span class="contact-link-label">GitHub</span><span class="contact-link-value">salmanfaris22</span></div>
+          </a>
+        </div>
+      </div>
+      <div class="contact-right animate-on-scroll">
+        <div class="contact-terminal">
+          <div class="terminal-header">
+            <div class="terminal-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+            <span class="terminal-title">bash - salman@portfolio</span>
+          </div>
+          <div class="terminal-body">
+            <div class="terminal-line"><span class="terminal-prompt">$</span><span class="terminal-cmd">whoami</span></div>
+            <div class="terminal-output">Salman Faris — Full Stack Developer</div>
+            <div class="terminal-line"><span class="terminal-prompt">$</span><span class="terminal-cmd">cat skills.txt</span></div>
+            <div class="terminal-output">Go | React | TypeScript | Docker | K8s | AWS</div>
+            <div class="terminal-line"><span class="terminal-prompt">$</span><span class="terminal-cmd">echo $STATUS</span></div>
+            <div class="terminal-output success">Open to new opportunities!</div>
+            <div class="terminal-line"><span class="terminal-prompt">$</span><span class="terminal-cmd">curl salmanfaris.dev/hire</span></div>
+            <div class="terminal-output json">{"status": "available", "response_time": "&lt;24h"}</div>
+            <div class="terminal-line"><span class="terminal-prompt">$</span><span class="terminal-typing"></span><span class="terminal-cursor blink">_</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+      </main>
+
+      
+      <div class="terminal-panel" id="terminal-panel">
+        <div class="terminal-panel-header">
+          <div class="terminal-panel-tabs">
+            <span class="terminal-panel-tab active">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M20 19.88V4.12L12 0L4 4.12V19.88L12 24L20 19.88ZM12 2.27L18 5.54V18.46L12 21.73L6 18.46V5.54L12 2.27Z"/></svg>
+              TERMINAL
+            </span>
+            <span class="terminal-panel-tab">PROBLEMS</span>
+            <span class="terminal-panel-tab">OUTPUT</span>
+          </div>
+          <div class="terminal-panel-actions">
+            <button class="terminal-panel-btn" data-action="clear-terminal" title="Clear">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19 6.41L17.59 5L12 10.59L6.41 5L5 6.41L10.59 12L5 17.59L6.41 19L12 13.41L17.59 19L19 17.59L13.41 12L19 6.41Z"/></svg>
+            </button>
+            <button class="terminal-panel-btn" data-action="toggle-terminal" title="Close Panel">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M7.41 8.59L12 13.17L16.59 8.59L18 10L12 16L6 10L7.41 8.59Z"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="terminal-panel-body" id="terminal-body">
+          <div class="t-output"><span class="t-success">[NexGo]</span> Welcome to Salman Faris Portfolio Terminal</div>
+          <div class="t-output"><span class="t-info">Type <span class="t-highlight">/help</span> for available commands.</span></div>
+          <div class="t-output">&nbsp;</div>
+          
+        </div>
+      </div>
+
+      
+      <div class="terminal-resize-handle" id="terminal-resize"></div>
+    </div>
+  </div>
+
+  
+  <footer class="statusbar" role="contentinfo">
+    <div class="statusbar-left">
+      <span class="statusbar-item branch">
+        <svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor"><path d="M14 4.5V14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V1.5A1.5 1.5 0 0 1 3.5 0h7L14 3.5v1z"/></svg>
+        main
+      </span>
+      <span class="statusbar-item" id="statusbar-errors">0 errors, 0 warnings</span>
+    </div>
+    <div class="statusbar-right">
+      <span class="statusbar-item" id="statusbar-line">Ln 1, Col 1</span>
+      <span class="statusbar-item">UTF-8</span>
+      <span class="statusbar-item" id="statusbar-lang">Go</span>
+      <span class="statusbar-item notification-dot">NexGo v2.2.1</span>
+    </div>
+  </footer>
+
+  
+  <button class="mobile-sidebar-toggle" aria-label="Toggle sidebar">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 18H21V16H3V18ZM3 13H21V11H3V13ZM3 6V8H21V6H3Z" fill="currentColor"/></svg>
+  </button>
+
+  
+  <div class="modal-overlay" id="about-modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <svg width="30" height="30" viewBox="0 0 16 16" fill="none"><path d="M1.28 1.02L6.8 4.59V11.41L1.28 14.98L0 14.25V1.75L1.28 1.02ZM7.6 4.07L12.4 1.02L16 3.06V12.94L12.4 14.98L7.6 11.93V4.07ZM12.4 5.13L8.8 7.5V8.5L12.4 10.87V5.13Z" fill="#007acc"/></svg>
+        <div>
+          <h3>Salman Faris</h3>
+          <p>Full Stack Developer | Go Specialist</p>
+        </div>
+      </div>
+      <div class="modal-body">
+        <p>Built with NexGo Framework v2.2.1</p>
+        <p>A Next.js-inspired Go web framework</p>
+        <p class="modal-link"><a href="https://salmanfaris.dev" target="_blank" rel="noopener">salmanfaris.dev</a></p>
+      </div>
+      <button class="modal-close" id="modal-close">OK</button>
+    </div>
+  </div>
+
+  
+  <div class="toast" id="toast"></div>
+</body>
+</html>

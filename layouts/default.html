@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en"{{ if .DevMode }} data-nexgo-dev="1"{{ end }}>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO: Full meta tags (title, description, OG, Twitter, canonical, keywords, author) -->
+  {{ seoTags (seoMeta .Title .Description .Canonical) }}
+
+  <!-- SEO: Resource preloading for performance -->
+  {{ preload "/static/css/global.css" "style" }}
+  {{ preload "/static/js/portfolio.js" "script" }}
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/global.css">
+  <link rel="alternate" type="application/rss+xml" title="Salman Faris RSS Feed" href="/rss.xml">
+  <script src="/_nexgo/runtime.js" defer></script>
+  <script src="/_nexgo/island-runtime.js" defer></script>
+  <script src="/static/js/portfolio.js" defer></script>
+
+  <!-- SEO: JSON-LD Breadcrumbs (auto-generated from URL path) -->
+  {{ breadcrumbs .Path }}
+
+  <!-- SEO: JSON-LD WebSite schema with search action -->
+  {{ websiteSchema "Salman Faris — Full Stack Developer" "https://salmanfaris.dev" }}
+
+  <!-- SEO: JSON-LD Organization schema -->
+  {{ orgSchema "Salman Faris" "https://salmanfaris.dev" "https://salmanfaris.dev/static/images/logo.png" }}
+
+  <!-- SEO: JSON-LD FAQ schema (common questions) -->
+  {{ faqSchema "Who is Salman Faris?" "Salman Faris is a Full Stack Developer specializing in Go (Golang), building high-performance scalable applications." "What technologies does Salman use?" "Go, React, TypeScript, Docker, Kubernetes, AWS, PostgreSQL, Redis, gRPC, and more." "Is Salman available for hire?" "Yes! Salman is open to new opportunities. Contact via email at salmanfariskalm@gmail.com." "What is NexGo?" "NexGo is a Next.js-inspired web framework built with Go, featuring file-based routing, SSR, SSG, islands architecture, and 200k+ req/sec performance." }}
+
+  <!-- SEO: JSON-LD Person schema (portfolio owner) -->
+  {{ jsonld (dict "@context" "https://schema.org" "@type" "Person" "name" "Salman Faris" "url" "https://salmanfaris.dev" "email" "salmanfariskalm@gmail.com" "jobTitle" "Full Stack Developer" "knowsAbout" (slice "Go" "Golang" "React" "TypeScript" "Docker" "Kubernetes" "AWS" "PostgreSQL") "sameAs" (slice "https://github.com/salmanfaris22" "https://instagram.com/salmanfaris")) }}
+
+  <!-- SEO: Core Web Vitals tracking (LCP, CLS, INP) -->
+  {{ vitals }}
+</head>
+<body>
+  <!-- VS Code Title Bar -->
+  <div class="titlebar">
+    <div class="titlebar-left">
+      <div class="titlebar-icon">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M1.28 1.02L6.8 4.59V11.41L1.28 14.98L0 14.25V1.75L1.28 1.02ZM7.6 4.07L12.4 1.02L16 3.06V12.94L12.4 14.98L7.6 11.93V4.07ZM12.4 5.13L8.8 7.5V8.5L12.4 10.87V5.13Z" fill="#007acc"/></svg>
+      </div>
+      <div class="titlebar-menus">
+        <!-- FILE MENU -->
+        <div class="menu-item">
+          <span class="menu-trigger">File</span>
+          <div class="menu-dropdown">
+            <button class="menu-action" data-action="new-file"><span class="menu-label">New File</span><span class="menu-shortcut">Ctrl+N</span></button>
+            <button class="menu-action" data-action="open-file"><span class="menu-label">Open File...</span><span class="menu-shortcut">Ctrl+O</span></button>
+            <button class="menu-action" data-action="open-folder"><span class="menu-label">Open Folder...</span><span class="menu-shortcut">Ctrl+K</span></button>
+            <div class="menu-separator"></div>
+            <button class="menu-action" data-action="save"><span class="menu-label">Save</span><span class="menu-shortcut">Ctrl+S</span></button>
+            <button class="menu-action" data-action="save-as"><span class="menu-label">Save As...</span><span class="menu-shortcut">Ctrl+Shift+S</span></button>
+            <div class="menu-separator"></div>
+            <button class="menu-action" data-action="download-cv"><span class="menu-label">Download Resume</span><span class="menu-shortcut"></span></button>
+            <div class="menu-separator"></div>
+            <button class="menu-action" data-action="close-tab"><span class="menu-label">Close Editor</span><span class="menu-shortcut">Ctrl+W</span></button>
+          </div>
+        </div>
+        <!-- EDIT MENU -->
+        <div class="menu-item">
+          <span class="menu-trigger">Edit</span>
+          <div class="menu-dropdown">
+            <button class="menu-action disabled"><span class="menu-label">Undo</span><span class="menu-shortcut">Ctrl+Z</span></button>
+            <button class="menu-action disabled"><span class="menu-label">Redo</span><span class="menu-shortcut">Ctrl+Shift+Z</span></button>
+            <div class="menu-separator"></div>
+            <button class="menu-action" data-action="copy-email"><span class="menu-label">Copy Email</span><span class="menu-shortcut"></span></button>
+            <button class="menu-action" data-action="copy-phone"><span class="menu-label">Copy Phone</span><span class="menu-shortcut"></span></button>
+            <div class="menu-separator"></div>
+            <button class="menu-action" data-action="find"><span class="menu-label">Find</span><span class="menu-shortcut">Ctrl+F</span></button>
+            <button class="menu-action" data-action="find-replace"><span class="menu-label">Find and Replace</span><span class="menu-shortcut">Ctrl+H</span></button>
+          </div>
+        </div>
+        <!-- VIEW MENU -->
+        <div class="menu-item">
+          <span class="menu-trigger">View</span>
+          <div class="menu-dropdown">
+            <button class="menu-action" data-action="toggle-sidebar"><span class="menu-label">Toggle Sidebar</span><span class="menu-shortcut">Ctrl+B</span></button>
+            <button class="menu-action" data-action="toggle-terminal"><span class="menu-label">Toggle Terminal</span><span class="menu-shortcut">Ctrl+`</span></button>
+            <div class="menu-separator"></div>
+            <button class="menu-action" data-tab="about"><span class="menu-label">About.go</span><span class="menu-shortcut">1</span></button>
+            <button class="menu-action" data-tab="skills"><span class="menu-label">Skills.json</span><span class="menu-shortcut">2</span></button>
+            <button class="menu-action" data-tab="projects"><span class="menu-label">Projects.tsx</span><span class="menu-shortcut">3</span></button>
+            <button class="menu-action" data-tab="experience"><span class="menu-label">Experience.md</span><span class="menu-shortcut">4</span></button>
+            <button class="menu-action" data-tab="contact"><span class="menu-label">Contact.html</span><span class="menu-shortcut">5</span></button>
+            <div class="menu-separator"></div>
+            <button class="menu-action" data-action="toggle-fullscreen"><span class="menu-label">Toggle Fullscreen</span><span class="menu-shortcut">F11</span></button>
+          </div>
+        </div>
+        <!-- GO MENU -->
+        <div class="menu-item">
+          <span class="menu-trigger">Go</span>
+          <div class="menu-dropdown">
+            <button class="menu-action" data-tab="about"><span class="menu-label">Go to About</span><span class="menu-shortcut"></span></button>
+            <button class="menu-action" data-tab="skills"><span class="menu-label">Go to Skills</span><span class="menu-shortcut"></span></button>
+            <button class="menu-action" data-tab="projects"><span class="menu-label">Go to Projects</span><span class="menu-shortcut"></span></button>
+            <button class="menu-action" data-tab="experience"><span class="menu-label">Go to Experience</span><span class="menu-shortcut"></span></button>
+            <button class="menu-action" data-tab="contact"><span class="menu-label">Go to Contact</span><span class="menu-shortcut"></span></button>
+            <div class="menu-separator"></div>
+            <a class="menu-action" href="https://github.com/salmanfaris22" target="_blank" rel="noopener"><span class="menu-label">Go to GitHub</span><span class="menu-shortcut"></span></a>
+            <a class="menu-action" href="https://salmanfaris.dev" target="_blank" rel="noopener"><span class="menu-label">Go to Website</span><span class="menu-shortcut"></span></a>
+          </div>
+        </div>
+        <!-- TERMINAL MENU -->
+        <div class="menu-item">
+          <span class="menu-trigger">Terminal</span>
+          <div class="menu-dropdown">
+            <button class="menu-action" data-action="toggle-terminal"><span class="menu-label">New Terminal</span><span class="menu-shortcut">Ctrl+`</span></button>
+            <button class="menu-action" data-action="toggle-terminal"><span class="menu-label">Toggle Terminal</span><span class="menu-shortcut">Ctrl+`</span></button>
+            <div class="menu-separator"></div>
+            <button class="menu-action" data-action="run-build"><span class="menu-label">Run Build Task</span><span class="menu-shortcut">Ctrl+Shift+B</span></button>
+            <button class="menu-action" data-action="run-task"><span class="menu-label">Run Task...</span><span class="menu-shortcut"></span></button>
+          </div>
+        </div>
+        <!-- HELP MENU -->
+        <div class="menu-item">
+          <span class="menu-trigger">Help</span>
+          <div class="menu-dropdown">
+            <a class="menu-action" href="https://github.com/salmanfaris22" target="_blank" rel="noopener"><span class="menu-label">GitHub Profile</span><span class="menu-shortcut"></span></a>
+            <a class="menu-action" href="https://salmanfaris.dev" target="_blank" rel="noopener"><span class="menu-label">Portfolio Website</span><span class="menu-shortcut"></span></a>
+            <a class="menu-action" href="mailto:salmanfariskalm@gmail.com"><span class="menu-label">Send Email</span><span class="menu-shortcut"></span></a>
+            <div class="menu-separator"></div>
+            <button class="menu-action" data-action="show-about"><span class="menu-label">About Salman Faris</span><span class="menu-shortcut"></span></button>
+            <div class="menu-separator"></div>
+            <a class="menu-action" href="https://github.com/salmanfaris22/nexgo" target="_blank" rel="noopener"><span class="menu-label">Built with NexGo</span><span class="menu-shortcut">v2.2.1</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="titlebar-center">
+      <span class="titlebar-title">Salman Faris — Portfolio</span>
+    </div>
+    <div class="titlebar-right">
+      <div class="titlebar-btn minimize"></div>
+      <div class="titlebar-btn maximize"></div>
+      <div class="titlebar-btn close"></div>
+    </div>
+  </div>
+
+  <!-- Search Panel (hidden by default) -->
+  <div class="search-panel" id="search-panel">
+    <div class="search-input-wrap">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M15.25 0C11.53 0 8.5 3.03 8.5 6.75C8.5 8.35 9.06 9.82 9.98 10.99L0 20.97L1.03 22L11.01 12.02C12.18 12.94 13.65 13.5 15.25 13.5C18.97 13.5 22 10.47 22 6.75C22 3.03 18.97 0 15.25 0Z" fill="currentColor"/></svg>
+      <input type="text" class="search-input" id="search-input" placeholder="Search portfolio..." autocomplete="off">
+      <button class="search-close" id="search-close">&times;</button>
+    </div>
+    <div class="search-results" id="search-results"></div>
+  </div>
+
+  <div class="vscode-container">
+    <!-- Activity Bar -->
+    <aside class="activity-bar" role="navigation" aria-label="Activity Bar">
+      <div class="activity-icons-top">
+        <button class="activity-icon active" data-section="explorer" title="Explorer (Ctrl+Shift+E)" aria-label="Explorer">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M17.5 0H8.5L7 1.5V6H2.5L1 7.5V22.5699L2.5 24H14.5699L16 22.5699V18H20.7L22 16.5699V4.5L17.5 0ZM17.5 2.12L19.88 4.5H17.5V2.12ZM14.5 22.5H2.5V7.5H7V16.5699L8.5 18H14.5V22.5ZM20.5 16.5H8.5V1.5H16V6H20.5V16.5Z" fill="currentColor"/></svg>
+        </button>
+        <button class="activity-icon" data-action="find" title="Search (Ctrl+Shift+F)" aria-label="Search">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M15.25 0C11.53 0 8.5 3.03 8.5 6.75C8.5 8.35 9.06 9.82 9.98 10.99L0 20.97L1.03 22L11.01 12.02C12.18 12.94 13.65 13.5 15.25 13.5C18.97 13.5 22 10.47 22 6.75C22 3.03 18.97 0 15.25 0ZM15.25 12C12.35 12 10 9.65 10 6.75C10 3.85 12.35 1.5 15.25 1.5C18.15 1.5 20.5 3.85 20.5 6.75C20.5 9.65 18.15 12 15.25 12Z" fill="currentColor"/></svg>
+        </button>
+        <button class="activity-icon" data-section="git" title="Source Control (Ctrl+Shift+G)" aria-label="Source Control">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M21.007 8.22C21.007 6.81 20.177 5.56 18.957 4.94C18.328 3.72 17.088 2.89 15.672 2.89C13.538 2.89 11.811 4.61 11.811 6.75C11.811 7.59 12.087 8.36 12.557 9L11.187 10.37C10.554 9.9 9.777 9.62 8.937 9.62C8.426 9.62 7.939 9.72 7.491 9.9V8.22C9.087 7.59 10.222 6.05 10.222 4.24C10.222 1.9 8.32 0 5.979 0C3.639 0 1.737 1.9 1.737 4.24C1.737 6.05 2.871 7.59 4.467 8.22V15.78C2.871 16.41 1.737 17.95 1.737 19.76C1.737 22.1 3.639 24 5.979 24C8.32 24 10.222 22.1 10.222 19.76C10.222 17.95 9.087 16.41 7.491 15.78V13.42C7.939 13.6 8.426 13.7 8.937 13.7C11.071 13.7 12.798 11.98 12.798 9.84C12.798 9.69 12.789 9.53 12.774 9.38L14.337 7.82C14.739 8.1 15.187 8.31 15.672 8.42V15.78C14.076 16.41 12.942 17.95 12.942 19.76C12.942 22.1 14.843 24 17.184 24C19.524 24 21.426 22.1 21.426 19.76C21.426 17.95 20.292 16.41 18.696 15.78V8.22H21.007Z" fill="currentColor"/></svg>
+        </button>
+        <button class="activity-icon" data-section="extensions" title="Extensions (Ctrl+Shift+X)" aria-label="Extensions">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M13.5 1.5L15 0H21L22.5 1.5V7.5L21 9H15L13.5 7.5V1.5ZM15 1.5V7.5H21V1.5H15ZM1.5 10.5L3 9H9L10.5 10.5V16.5L9 18H3L1.5 16.5V10.5ZM3 10.5V16.5H9V10.5H3ZM13.5 10.5L15 9H21L22.5 10.5V16.5L21 18H15L13.5 16.5V10.5ZM15 10.5V16.5H21V10.5H15ZM1.5 1.5L3 0H9L10.5 1.5V7.5L9 9H3L1.5 7.5V1.5ZM3 1.5V7.5H9V1.5H3Z" fill="currentColor"/></svg>
+        </button>
+      </div>
+      <div class="activity-icons-bottom">
+        <button class="activity-icon" data-tab="contact" title="Profile" aria-label="Profile">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 12C14.21 12 16 10.21 16 8C16 5.79 14.21 4 12 4C9.79 4 8 5.79 8 8C8 10.21 9.79 12 12 12ZM12 5.5C13.38 5.5 14.5 6.62 14.5 8C14.5 9.38 13.38 10.5 12 10.5C10.62 10.5 9.5 9.38 9.5 8C9.5 6.62 10.62 5.5 12 5.5ZM12 13.5C9.33 13.5 4 14.84 4 17.5V20H20V17.5C20 14.84 14.67 13.5 12 13.5Z" fill="currentColor"/></svg>
+        </button>
+        <button class="activity-icon" title="Settings" aria-label="Settings">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M19.14 12.94C19.18 12.64 19.2 12.33 19.2 12C19.2 11.68 19.18 11.36 19.13 11.06L21.16 9.48C21.34 9.34 21.39 9.07 21.28 8.87L19.36 5.55C19.24 5.33 18.99 5.26 18.77 5.33L16.38 6.29C15.88 5.91 15.35 5.59 14.76 5.35L14.4 2.81C14.36 2.57 14.16 2.4 13.92 2.4H10.08C9.84 2.4 9.65 2.57 9.61 2.81L9.25 5.35C8.66 5.59 8.12 5.92 7.63 6.29L5.24 5.33C5.02 5.25 4.77 5.33 4.65 5.55L2.74 8.87C2.62 9.08 2.66 9.34 2.86 9.48L4.89 11.06C4.84 11.36 4.8 11.69 4.8 12C4.8 12.31 4.82 12.64 4.87 12.94L2.84 14.52C2.66 14.66 2.61 14.93 2.72 15.13L4.64 18.45C4.76 18.67 5.01 18.74 5.23 18.67L7.62 17.71C8.12 18.09 8.65 18.41 9.24 18.65L9.6 21.19C9.65 21.43 9.84 21.6 10.08 21.6H13.92C14.16 21.6 14.36 21.43 14.39 21.19L14.75 18.65C15.34 18.41 15.88 18.09 16.37 17.71L18.76 18.67C18.98 18.75 19.23 18.67 19.35 18.45L21.27 15.13C21.39 14.91 21.34 14.66 21.15 14.52L19.14 12.94ZM12 15.6C10.02 15.6 8.4 13.98 8.4 12C8.4 10.02 10.02 8.4 12 8.4C13.98 8.4 15.6 10.02 15.6 12C15.6 13.98 13.98 15.6 12 15.6Z" fill="currentColor"/></svg>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar" role="complementary" aria-label="Explorer">
+      <div class="sidebar-header">
+        <span>EXPLORER</span>
+        <button class="sidebar-toggle-btn" aria-label="Toggle sidebar">...</button>
+      </div>
+      <div class="sidebar-section">
+        <div class="sidebar-section-title" data-collapse="portfolio">
+          <span class="chevron open">&#9656;</span> PORTFOLIO
+        </div>
+        <div class="sidebar-files" id="portfolio-files">
+          <button class="sidebar-file active" data-tab="landing">
+            <span class="file-icon html"></span> index.html
+          </button>
+          <button class="sidebar-file" data-tab="about">
+            <span class="file-icon go"></span> About.go
+          </button>
+          <button class="sidebar-file" data-tab="skills">
+            <span class="file-icon json"></span> Skills.json
+          </button>
+          <button class="sidebar-file" data-tab="projects">
+            <span class="file-icon ts"></span> Projects.tsx
+          </button>
+          <button class="sidebar-file" data-tab="experience">
+            <span class="file-icon md"></span> Experience.md
+          </button>
+          <button class="sidebar-file" data-tab="contact">
+            <span class="file-icon html"></span> Contact.html
+          </button>
+          <!-- User-created files go here via JS -->
+        </div>
+      </div>
+      <div class="sidebar-section">
+        <div class="sidebar-section-title" data-collapse="links">
+          <span class="chevron open">&#9656;</span> QUICK LINKS
+        </div>
+        <div class="sidebar-files" id="links-files">
+          <a class="sidebar-file" href="https://salmanfaris.dev" target="_blank" rel="noopener">
+            <span class="file-icon link"></span> salmanfaris.dev
+          </a>
+          <a class="sidebar-file" href="https://github.com/salmanfaris22" target="_blank" rel="noopener">
+            <span class="file-icon link"></span> GitHub
+          </a>
+          <a class="sidebar-file" href="mailto:salmanfariskalm@gmail.com">
+            <span class="file-icon link"></span> Email
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Editor + Terminal Wrapper -->
+    <div class="editor-wrapper">
+      <!-- Main Editor Area -->
+      <main class="editor-area" id="nexgo-root">
+        {{ .Content }}
+      </main>
+
+      <!-- Integrated Terminal Panel -->
+      <div class="terminal-panel" id="terminal-panel">
+        <div class="terminal-panel-header">
+          <div class="terminal-panel-tabs">
+            <span class="terminal-panel-tab active">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M20 19.88V4.12L12 0L4 4.12V19.88L12 24L20 19.88ZM12 2.27L18 5.54V18.46L12 21.73L6 18.46V5.54L12 2.27Z"/></svg>
+              TERMINAL
+            </span>
+            <span class="terminal-panel-tab">PROBLEMS</span>
+            <span class="terminal-panel-tab">OUTPUT</span>
+          </div>
+          <div class="terminal-panel-actions">
+            <button class="terminal-panel-btn" data-action="clear-terminal" title="Clear">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19 6.41L17.59 5L12 10.59L6.41 5L5 6.41L10.59 12L5 17.59L6.41 19L12 13.41L17.59 19L19 17.59L13.41 12L19 6.41Z"/></svg>
+            </button>
+            <button class="terminal-panel-btn" data-action="toggle-terminal" title="Close Panel">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M7.41 8.59L12 13.17L16.59 8.59L18 10L12 16L6 10L7.41 8.59Z"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="terminal-panel-body" id="terminal-body">
+          <div class="t-output"><span class="t-success">[NexGo]</span> Welcome to Salman Faris Portfolio Terminal</div>
+          <div class="t-output"><span class="t-info">Type <span class="t-highlight">/help</span> for available commands.</span></div>
+          <div class="t-output">&nbsp;</div>
+          <!-- Interactive prompt is injected by JS (initInteractiveTerminal) -->
+        </div>
+      </div>
+
+      <!-- Terminal Resize Handle -->
+      <div class="terminal-resize-handle" id="terminal-resize"></div>
+    </div>
+  </div>
+
+  <!-- Status Bar -->
+  <footer class="statusbar" role="contentinfo">
+    <div class="statusbar-left">
+      <span class="statusbar-item branch">
+        <svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor"><path d="M14 4.5V14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V1.5A1.5 1.5 0 0 1 3.5 0h7L14 3.5v1z"/></svg>
+        main
+      </span>
+      <span class="statusbar-item" id="statusbar-errors">0 errors, 0 warnings</span>
+    </div>
+    <div class="statusbar-right">
+      <span class="statusbar-item" id="statusbar-line">Ln 1, Col 1</span>
+      <span class="statusbar-item">UTF-8</span>
+      <span class="statusbar-item" id="statusbar-lang">Go</span>
+      <span class="statusbar-item notification-dot">NexGo v2.2.1</span>
+    </div>
+  </footer>
+
+  <!-- Mobile menu toggle -->
+  <button class="mobile-sidebar-toggle" aria-label="Toggle sidebar">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 18H21V16H3V18ZM3 13H21V11H3V13ZM3 6V8H21V6H3Z" fill="currentColor"/></svg>
+  </button>
+
+  <!-- About Modal -->
+  <div class="modal-overlay" id="about-modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <svg width="30" height="30" viewBox="0 0 16 16" fill="none"><path d="M1.28 1.02L6.8 4.59V11.41L1.28 14.98L0 14.25V1.75L1.28 1.02ZM7.6 4.07L12.4 1.02L16 3.06V12.94L12.4 14.98L7.6 11.93V4.07ZM12.4 5.13L8.8 7.5V8.5L12.4 10.87V5.13Z" fill="#007acc"/></svg>
+        <div>
+          <h3>Salman Faris</h3>
+          <p>Full Stack Developer | Go Specialist</p>
+        </div>
+      </div>
+      <div class="modal-body">
+        <p>Built with NexGo Framework v2.2.1</p>
+        <p>A Next.js-inspired Go web framework</p>
+        <p class="modal-link"><a href="https://salmanfaris.dev" target="_blank" rel="noopener">salmanfaris.dev</a></p>
+      </div>
+      <button class="modal-close" id="modal-close">OK</button>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast"></div>
+</body>
+</html>
